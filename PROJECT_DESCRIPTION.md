@@ -12,7 +12,7 @@ AI Business Assistant (GrowthPilot) is a Streamlit-based business workspace that
 - Business idea and market research prompts
 - Sales, content, and email-writing assistance
 - Settings for viewing and managing application configuration
-- Local session-based conversation history
+
 
 ## Technology
 
